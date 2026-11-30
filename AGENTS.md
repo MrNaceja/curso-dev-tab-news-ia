@@ -21,6 +21,10 @@ Clone do [TabNews](https://www.tabnews.com.br), desenvolvido nas aulas do Curso.
 - `npm run lint:fix`: verifica e aplica as correções automáticas do Biome.
 - `npm run format`: formata os arquivos com o Biome.
 
+## Quality gate de pre-commit
+
+O Husky (`.husky/pre-commit`) executa o lint-staged a cada commit. Ele roda `biome check --write` nos arquivos em stage, aplicando formatação e correções seguras e reenviando-os ao stage. Se restar algum erro de lint, o commit é bloqueado. Não use `--no-verify` para contornar o gate.
+
 Rode `npm run lint` antes de concluir uma tarefa. A configuração está em `biome.json`.
 
 ## Idioma
