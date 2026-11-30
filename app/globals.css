@@ -8,6 +8,7 @@ body {
 main {
   position: relative;
   height: 100vh;
+  /* biome-ignore lint/suspicious/noDuplicateProperties: fallback para navegadores sem dvh */
   height: 100dvh;
   overflow: hidden;
   display: flex;
