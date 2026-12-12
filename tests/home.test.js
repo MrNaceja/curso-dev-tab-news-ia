@@ -1,9 +1,9 @@
-import { describe, expect, inject, test } from "vitest";
+import { describe, expect, inject, it } from "vitest";
 
 const baseUrl = inject("baseUrl");
 
 describe("home", () => {
-  test("returns 200 and shows the current title", async () => {
+  it("returns 200 and shows the current title", async () => {
     const response = await fetch(baseUrl);
     const html = await response.text();
 
@@ -13,7 +13,7 @@ describe("home", () => {
     );
   });
 
-  test("returns 404 for a nonexistent route", async () => {
+  it("returns 404 for a nonexistent route", async () => {
     const response = await fetch(`${baseUrl}/endereco-que-nao-existe`);
 
     expect(response.status).toBe(404);
