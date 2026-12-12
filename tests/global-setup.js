@@ -1,5 +1,7 @@
 import { execSync, spawn } from "node:child_process";
 
+process.loadEnvFile(".env.development");
+
 const PORT = 3100;
 const BASE_URL = `http://localhost:${PORT}`;
 const STARTUP_TIMEOUT_MS = 30_000;
