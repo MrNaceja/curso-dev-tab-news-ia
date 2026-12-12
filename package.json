@@ -8,7 +8,8 @@
     "lint": "biome check",
     "lint:fix": "biome check --write",
     "format": "biome format --write",
-    "prepare": "husky"
+    "prepare": "husky",
+    "test": "vitest run"
   },
   "dependencies": {
     "next": "16.2.12",
@@ -18,7 +19,8 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3"
+    "lint-staged": "^17.6.3",
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "*": "biome check --write --no-errors-on-unmatched --files-ignore-unknown=true"
