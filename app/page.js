@@ -24,7 +24,8 @@ export default function Home() {
       <Band className="band-b" />
       <div className="content">
         <h1>
-          Esta página foi quebrada de propósito para testar o CI, trilha de IA.
+          Esta página atualmente encontra-se em construção no curso.dev trilha
+          de IA.
         </h1>
         <a
           href="https://github.com/MrNaceja/curso-dev-tab-news-ia"
