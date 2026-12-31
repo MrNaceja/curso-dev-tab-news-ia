@@ -27,10 +27,17 @@ O Husky (`.husky/pre-commit`) executa o lint-staged a cada commit. Ele roda `bio
 
 Rode `npm run lint` antes de concluir uma tarefa. A configuração está em `biome.json`.
 
+## Testes
+
+- Toda rota (`app/**/route.js` ou página) precisa de um teste e2e em `tests/`, que acesse o servidor e o banco de dados de verdade (sem mocks).
+- Suba o banco local antes de rodar os testes: `npm run services:up`. Depois, `npm test`.
+
 ## Idioma
 
 Documentação e textos de interface em português do Brasil; código em inglês.
 
 ## Segurança
 
-Nunca versione segredos nem arquivos de ambiente.
+Nunca versione segredos nem arquivos de ambiente com credenciais reais (produção, homologação ou de terceiros).
+
+Exceção: arquivos de ambiente que contenham apenas informações do banco local de desenvolvimento, ou que sirvam de instrução para outras pessoas (como o `.env.development`), podem ser versionados. Ao adicionar um desses arquivos, libere-o explicitamente no `.gitignore`.

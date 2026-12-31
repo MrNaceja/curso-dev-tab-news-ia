@@ -22,7 +22,8 @@
     },
     "domains": {
       "next": "recommended",
-      "react": "recommended"
+      "react": "recommended",
+      "test": "all"
     }
   },
   "javascript": {
